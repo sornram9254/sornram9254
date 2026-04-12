@@ -55,6 +55,12 @@
     - usersearch.org
     - etc...
 - ⚔️ Certificatons & Badges:
+    - Knight Squad Academy
+        - Certified Web App Penetration Testing Apprentice (kWAPTA) <sup>[verify](https://credential.knightsquad.academy/KSA-D8H9G5FL1004)</sup>
+    - Red Team Leaders
+        - Certified Cybersecurity Educator Professional (CCEP) <sup>[verify](https://courses.redteamleaders.com/exam-completion/50a8f7335ee45d5a)</sup>
+    - TryHackMe
+        - Junior Penetration Tester (PT1) <sup>[verify](https://www.credly.com/badges/5c49c046-75af-441d-913e-1f2697adc02d)</sup>
     - The SecOps Group
         - Certified AppSec Practitioner (CAP) <sup>[verify](https://www.credential.net/d0f3f1ca-2c12-4977-a749-0595a90fa5df?username=sornram9254)</sup>
         - Certified Cloud Security Practitioner : AWS (CCSP-AWS) <sup>[verify](https://www.credential.net/95ca3a99-0281-48fe-94b1-42726eb123a8?username=sornram9254)</sup>
@@ -81,8 +87,6 @@
         - Professional Qualifications (System Analysis and Design) <sup>[verify](https://www.credential.net/a651cc4f-5bf0-4719-9027-f7d76c361953?username=sornram9254)</sup>
     - IT Professionals Examination Council (ITPEC)
         - Information Technology Professional Examination Certificate (ITPE) <sup>[verify](https://www.credential.net/b6333d42-461d-46fe-bd6e-831c84b0a42b?username=sornram9254)</sup>
-    - TryHackMe
-        - Junior Penetration Tester (PT1) <sup>[verify](https://www.credly.com/badges/5c49c046-75af-441d-913e-1f2697adc02d)</sup>
  <hr/>
 <div>
   <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CAP.png" width="130" height="130">
