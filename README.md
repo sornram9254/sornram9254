@@ -88,19 +88,23 @@
     - IT Professionals Examination Council (ITPEC)
         - Information Technology Professional Examination Certificate (ITPE) <sup>[verify](https://www.credential.net/b6333d42-461d-46fe-bd6e-831c84b0a42b?username=sornram9254)</sup>
  <hr/>
-<div>
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CAP.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CNPen.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CCSP-AWS.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/C-ADPenX.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/MCRTA.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/BTSE.png" width="130" height="130">
-</div>
-<div>
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eJPT.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eWPT.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eWPTX.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eMAPT.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CRTA.png" width="130" height="130">
-  <img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/OSCP.png" width="130" height="130">
-</div>
+
+<table>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CAP.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CNPen.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CCSP-AWS.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/C-ADPenX.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/MCRTA.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/BTSE.png" width="130" height="130"></td>
+</tr>
+<tr>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eJPT.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eWPT.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eWPTX.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/eMAPT.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/CRTA.png" width="130" height="130"></td>
+  <td><img src="https://raw.githubusercontent.com/sornram9254/sornram9254/main/certs/OSCP.png" width="130" height="130"></td>
+</tr>
+<table>
+
