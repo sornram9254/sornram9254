@@ -34,6 +34,7 @@
     - HackerOne	: hackerone.com/sornram9254
     - Open Bug Bounty	: openbugbounty.org/researchers/sornram9254/
 - 🪲 CVEs:
+  <br/>** All vulnerabilities independently discovered through manual security research without AI assistance.
     - [CVE-2022-38577](https://github.com/sornram9254/CVE-BBP-VDP/tree/main/CVE-2022-38577) : ProcessMaker - User Profile Privilege Escalation)
     - [CVE-2023-37137](https://github.com/sornram9254/CVE-BBP-VDP/tree/main/CVE-2023-37137) : (RESERVED) _____________________________________
     - [CVE-2025-25539](https://github.com/sornram9254/CVE-BBP-VDP/tree/main/CVE-2025-25539) : Local File Inclusion in Vasco Self-Service Portal
